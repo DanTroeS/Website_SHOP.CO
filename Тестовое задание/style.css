@@ -936,6 +936,9 @@ hr {
     font-size: 16px;
     color: rgb(0, 0, 0);
   }
+  .arrivals__list {
+    justify-content: center;
+  }
   .search__form {
     margin-left: 20px;
   }
@@ -1196,15 +1199,28 @@ hr {
 }
 @media (min-width: 1920px) {
   .decoration_big {
-    right: 400px;
+    right: 100px;
   }
   .decoration_small {
-    left: 800px;
+    left: 1050px;
+    top: 600px;
   }
   .arrivals__list {
     justify-content: center;
   }
   .style__container {
     margin-left: 80px;
+  }
+  .hero {
+    background-size: 2000px 800px;
+  }
+  .link__list {
+    margin-left: 80px;
+  }
+  .search-container label {
+    width: 656px;
+  }
+  .link__icon {
+    margin-left: 200px;
   }
 }/*# sourceMappingURL=style.css.map */
